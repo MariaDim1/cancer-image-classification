@@ -54,4 +54,4 @@ python src/evaluate.py
 
 ## Author
 
-Maria Dim1
+Maria Dimou
